@@ -1,0 +1,5 @@
+{
+  "operationName": "deleteWorkItem",
+  "variables": { "input": { "id": "gid://gitlab/WorkItem/34486" } },
+  "query": "mutation deleteWorkItem($input: WorkItemDeleteInput!) {\n  workItemDelete(input: $input) {\n    errors\n    __typename\n  }\n}\n"
+}
